@@ -1,0 +1,38 @@
+.div-master{
+    flex-direction:row;
+    align-items: center;
+    display: flex;
+    gap: 1rem;
+
+}
+
+
+.card {
+    border: 1px solid white;
+    width: 20%;
+    min-width: 16rem; 
+    height: auto;    
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    gap: 1rem;            
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 100%;
+    max-width: 12rem;      
+    aspect-ratio: 1 / 1;    
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+.description {
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.5;      
+    text-align: center;
+    margin: 0;
+}
